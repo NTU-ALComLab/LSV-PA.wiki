@@ -13,3 +13,6 @@ Here we document necessary information (or pointers to the information) about AB
 - Command `show` requires:  
     - `sudo apt install graphviz`
     - `sudo apt install gv`
+- [SOP operations](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/base/abc/abcSop.c)  
+    - How is an SOP stored?
+    - How to iterate through cubes in an SOP?
