@@ -8,7 +8,8 @@ Here we document necessary information (or pointers to the information) about AB
 - [Basic data structure](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/base/abc/abc.h)  
 - [An example command](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/ext-lsv/lsvCmd.cpp)  
     - Demonstrating how to iterate a circuit and print the information of gates
-- Circuit file format: blif, ...
+- Circuit file format:  
+    - [blif](https://course.ece.cmu.edu/~ee760/760docs/blif.pdf)
 - Command `show` requires:  
     - `sudo apt install graphviz`
     - `sudo apt install gv`
