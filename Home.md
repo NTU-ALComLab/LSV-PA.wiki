@@ -8,3 +8,4 @@ Here we document necessary information (or pointers to the information) about AB
 - [Basic data structure](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/base/abc/abc.h)  
 - [An example command](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/ext-lsv/lsvCmd.cpp)  
     - Demonstrating how to iterate a circuit and print the information of gates
+- Circuit file format: blif, ...
