@@ -1,0 +1,1 @@
+Consider an one-bit full adder in the blif format.
