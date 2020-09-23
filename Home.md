@@ -6,7 +6,7 @@ It is not intended to be a comprehensive tutorial, but will cover most of the ne
 
 ## ABC Tutorial
 - [Installation](./Installation)
-- Demo
+- [Demo](./Demo)
 - [External package](https://github.com/berkeley-abc/ext-hello-abc/blob/master/README.md)  
 - [Basic data structure](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/base/abc/abc.h)  
 - [An example command](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/ext-lsv/lsvCmd.cpp)  
