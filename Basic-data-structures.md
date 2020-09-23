@@ -18,7 +18,7 @@ You can find the complete description [here](https://github.com/NTU-ALComLab/LSV
 
 ## Operation
 
-**Rule of Thumb**: Always try to use the provided APIs to operate these objects!
+**Rule of Thumb**: Always try to use the provided APIs to operate these objects! (Most of the time there is an API for the specific operation you want. If you cannot find a suitable API, create an issue and the TA will take a look.)
 
 You can find many useful APIs in this [file](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/base/abc/abc.h).
 
