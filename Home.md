@@ -5,7 +5,7 @@ Here we document basic knowledge (or pointers to those information) about ABC.
 It is not intended to be a comprehensive tutorial, but will cover most of the necessary information for LSV PAs.
 
 ## ABC Tutorial
-- [Installation](../Installation)
+- [Installation](Installation)
 - Demo
 - [External package](https://github.com/berkeley-abc/ext-hello-abc/blob/master/README.md)  
 - [Basic data structure](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/base/abc/abc.h)  
