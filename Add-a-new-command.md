@@ -5,5 +5,9 @@ You can refer to the following code snippet:
 
 https://github.com/NTU-ALComLab/LSV-PA/blob/4c4611ea179a05c5c42a02bdeb0ca8f7bd7a4041/src/ext-lsv/lsvCmd.cpp#L7-L17
 
+In short, we have to create an object of type `Abc_FrameInitializer_t` whose data members point to functions `init` and `destroy`.
+The function `init` will add commands to the frame (`Abc_Frame_t`).
+The function `destroy` will be called before the external package is shut down.
+
 The best thing about this method is that you don't need to change other parts of ABC except your own package.
 It is more flexible and less error-prone for beginners.
