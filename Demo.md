@@ -17,9 +17,11 @@ Consider an one-bit full adder in the [blif format](https://www.cse.iitb.ac.in/~
 
 We can read the circuit into ABC and print its basic statistics:
 ```
-abc 01> r full_adder.blif 
+abc 01> r lsv/full_adder.blif 
 abc 02> ps
 full_adder                    : i/o =    3/    2  lat =    0  nd =     2  edge =      6  cube =     7  lev = 1
 ```
 
-We can also plot the circuit by command `show`:
+We can also visualize the circuit by command `show` (packages `graphviz` and `gv` required):
+
+![full adder](https://github.com/NTU-ALComLab/LSV-PA/blob/master/lsv/full_adder.png)
