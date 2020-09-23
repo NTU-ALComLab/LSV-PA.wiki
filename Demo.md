@@ -1,3 +1,13 @@
+## Outline
+In this demo, we will show: 
+- how to read a circuit by command `read`
+- print its statistics by command `print_stats`
+- visualize the circuit by command `show`
+- transform the circuit into an **and-inverter graph** (AIG) by command `strash`
+- simplify the AIG by command `fraig`
+- check the equivalence of two circuits by command `cec` 
+
+## Demonstration
 Consider an one-bit full adder in the [blif format](https://www.cse.iitb.ac.in/~supratik/courses/cs226/spr16/blif.pdf):
 ```
 .model full_adder
