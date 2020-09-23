@@ -4,7 +4,7 @@ You are required to add your own commands to finish the tasks in PAs.
 We also need to understand basic data structures used in ABC, such as `Abc_Ntk_t` and `Abc_Obj_t`.
 They are used to model logic networks and gates.
   
-We also provide an example command as a starting point for you to get familiar with ABC.
+We provide an example command as a starting point for you to get familiar with ABC.
 It iterates the nodes in a network and prints the information.
 
 Some selective topics that might be used in PAs are listed at the end.
