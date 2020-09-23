@@ -17,8 +17,7 @@ Please visit the following pages for more details.
 
 - [Add a new command](./Add-a-new-command)  
 - [Basic data structures](./Basic-data-structures)  
-- [An example command](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/ext-lsv/lsvCmd.cpp)  
-    - Demonstrating how to iterate a circuit and print the information of gates
+- [Example command](./Example-command)  
 - [SOP operations](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/base/abc/abcSop.c)  
     - How is an SOP stored?
     - How to iterate through cubes in an SOP?
