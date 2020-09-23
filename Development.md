@@ -18,4 +18,7 @@ Please visit the following pages for more details.
 - [Add a new command](./Add-a-new-command)  
 - [Basic data structures](./Basic-data-structures)  
 - [Example command](./Example-command)  
-- [Selective topics](./Selective-topics)
+- Selective topics
+    - [SOP operations](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/base/abc/abcSop.c)  
+        - How is an SOP stored?
+        - How to iterate through cubes in an SOP?
