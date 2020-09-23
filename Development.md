@@ -3,7 +3,7 @@ You are required to add your own commands to finish the tasks in PAs.
 
 We also need to understand basic data structures used in ABC, including `Abc_Frame_t`, `Abc_Ntk_t`, and `Abc_Obj_t`.
 `Abc_Frame_t` holds all registered commands and stores the current network.
-`Abc_Ntk_t` and `Abc_Obj_t` are used to model logic networks and gates, respectively.
+`Abc_Ntk_t` and `Abc_Obj_t` are used to model networks and gates, respectively.
   
 We provide an example command as a starting point for you to get familiar with ABC.
 It iterates the nodes in a network and prints the information.
