@@ -6,7 +6,6 @@ We also need to understand basic data structures used in ABC, including `Abc_Fra
 `Abc_Ntk_t` and `Abc_Obj_t` are used to model networks and gates, respectively.
   
 We provide an example command as a starting point for you to get familiar with ABC.
-It iterates the nodes in a network and prints the information.
 
 Some selective topics that might be used in PAs are listed at the end.
 This page will be updated when additional information is required.
