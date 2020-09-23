@@ -8,3 +8,4 @@ It is not intended to be a comprehensive tutorial, but will cover most of the ne
 - [Installation](./Installation)
 - [Demo](./Demo)
 - [Development](./Development)
+- [Resource](./Resource)
