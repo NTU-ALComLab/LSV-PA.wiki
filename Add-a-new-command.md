@@ -1,0 +1,1 @@
+There are several ways to add new commands. We recommend students to follow this [readme](https://github.com/berkeley-abc/ext-hello-abc) to create an external package to host the new commands. You don't need to change other parts of ABC except your own package.
