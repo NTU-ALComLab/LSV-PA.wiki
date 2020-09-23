@@ -14,7 +14,7 @@ Please visit the following pages for more details.
 
 ## Content
 
-- [Add a new command](https://github.com/berkeley-abc/ext-hello-abc/blob/master/README.md)  
+- [Add a new command](./Add-a-new-command)  
 - [Basic data structure](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/base/abc/abc.h)  
 - [An example command](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/ext-lsv/lsvCmd.cpp)  
     - Demonstrating how to iterate a circuit and print the information of gates
