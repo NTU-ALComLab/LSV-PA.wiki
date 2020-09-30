@@ -7,6 +7,26 @@ In this demo, we will show:
 - simplify the AIG by command `fraig`
 - check the equivalence of two circuits by command `cec` 
 
+**Note:** Use `-h` option to see the usage of a command. For example:
+```
+abc 01> cec -h
+usage: cec [-T num] [-C num] [-I num] [-P num] [-psnvh] <file1> <file2>
+	         performs combinational equivalence checking
+	-T num : approximate runtime limit in seconds [default = 20]
+	-C num : limit on the number of conflicts [default = 10000]
+	-I num : limit on the number of clause inspections [default = 0]
+	-P num : partition size for multi-output networks [default = unused]
+	-p     : toggle automatic partitioning [default = no]
+	-s     : toggle "SAT only" and "FRAIG + SAT" [default = FRAIG + SAT]
+	-n     : toggle how CIs/COs are matched (by name or by order) [default = by name]
+	-v     : toggle verbose output [default = no]
+	-h     : print the command usage
+	file1  : (optional) the file with the first network
+	file2  : (optional) the file with the second network
+	         if no files are given, uses the current network and its spec
+	         if one file is given, uses the current network and the file
+```
+
 ## Demonstration
 Consider an [one-bit full adder](https://github.com/NTU-ALComLab/LSV-PA/blob/master/lsv/example/full_adder.blif) in the [blif format](https://www.cse.iitb.ac.in/~supratik/courses/cs226/spr16/blif.pdf):
 ```
