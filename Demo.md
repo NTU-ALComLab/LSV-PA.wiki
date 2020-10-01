@@ -28,7 +28,7 @@ usage: cec [-T num] [-C num] [-I num] [-P num] [-psnvh] <file1> <file2>
 ```
 
 ## Demonstration
-Consider an [one-bit full adder](https://github.com/NTU-ALComLab/LSV-PA/blob/master/lsv/example/full_adder.blif) in the [blif format](https://www.cse.iitb.ac.in/~supratik/courses/cs226/spr16/blif.pdf):
+Consider an [one-bit full adder](https://github.com/NTU-ALComLab/LSV-PA/blob/master/lsv/example/full_adder.blif) in the [blif format](https://people.eecs.berkeley.edu/~alanmi/publications/other/blif.pdf):
 ```
 .model full_adder
 .inputs a b c-in
