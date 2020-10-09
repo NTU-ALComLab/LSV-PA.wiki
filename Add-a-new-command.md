@@ -16,9 +16,9 @@ It is more flexible and less error-prone for beginners.
 
 Note that there is no restriction on how to implement the commands for the PAs.
 You can define new functions or new classes in new files.
-Although strongly discouraged, you can even **modify** existing functions or classes to meet your needs.
+Although strongly discouraged, you can even modify existing functions or classes to meet your needs.
 
 However, if you create a new file in an external package, you might notice that `git` does not track those files.
-This observation was pointed out in this issue #
+This observation was pointed out in this [issue]()
 
 
