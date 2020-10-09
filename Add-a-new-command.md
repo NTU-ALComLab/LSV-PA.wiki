@@ -11,3 +11,14 @@ The function `destroy` will be called before the external package is shut down.
 
 The best thing about this method is that you don't need to change other parts of ABC except your own package.
 It is more flexible and less error-prone for beginners.
+
+### Implementing commands for the PAs
+
+Note that there is no restriction on how to implement the commands for the PAs.
+You can define new functions or new classes in new files.
+Although strongly discouraged, you can even **modify** existing functions or classes to meet your needs.
+
+However, if you create a new file in an external package, you might notice that `git` does not track those files.
+This observation was pointed out in this issue #
+
+
