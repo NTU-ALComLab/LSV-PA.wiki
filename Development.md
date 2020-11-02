@@ -18,4 +18,5 @@ Please visit the following pages for more details.
 - [Basic data structures](./Basic-data-structures)  
 - [Example command](./Example-command)  
 - Selective topics
-    - [SOP operations](./SOP-operations)  
+    - [SOP operations](./SOP-operations)
+    - [AIG, CNF, and SAT](./AIG-CNF-SAT-operations)
