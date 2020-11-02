@@ -19,4 +19,4 @@ Please visit the following pages for more details.
 - [Example command](./Example-command)  
 - Selective topics
     - [SOP operations](./SOP-operations)
-    - [AIG, CNF, and SAT](./AIG-CNF-SAT-operations)
+    - [AIG, CNF, and SAT](./AIG,-CNF,-and-SAT-operations)
