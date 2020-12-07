@@ -12,8 +12,17 @@
 - Method `Cnf_DataLift()` increments variables in a formula by the specified number.
 - To create a fresh copy, first duplicate the original CNF formula and lift its variables.
 
-4. How to initialize an SAT solver (`sat_solver`)?
-5. How to manipulate an SAT solver (e.g., create variables, add clauses, solve with assumptions, etc)?
+4. How to initialize an SAT solver (`sat_solver`)?  
+- Method `Cnf_DataWriteIntoSolver()` takes a CNF formula `Cnf_Dat_t` and returns an SAT solver `sat_solver` with the formula.
+- Method `sat_solver_new()` creates an empty SAT solver.
+
+5. How to manipulate an SAT solver (e.g., create variables, add clauses, solve with assumptions, etc)?  
+- In SAT solvers, variables and literals are just integers `int`. A positive literal of a variable is the double of it. A negative literal is a positive literal plus one. A clause or an assumption is an array of literals.
+- Method `sat_solver_addvar()` creates a new variable in the solver.
+- Method `sat_solver_setnvars()` creates a specified number of variables.
+- Method `sat_solver_addclause()` adds a clause into the solver. A clause, i.e., an integer array (`lit*`) is specified by the beginning and end of the array.
+- Method `sat_solver_add_buffer_enable()` adds clauses to assert the equivalence (namely, a buffer) between two variables controlled by an enabling variable.
+
 6. How to obtain the variable allocated for a specific gate in the AIG circuit?
 
 To answer the above questions, command `dsat` is a good starting point.
