@@ -1,4 +1,4 @@
-## Key Questions and APIs
+## Key Questions and Commonly-Used APIs
 1. How to obtain an AIG circuit (`Aig_Man_t`) from a network (`Abc_Ntk_t`)?  
 - Method `Abc_NtkToDar()` derives an equivalent `Aig_Man_t` (global AIG circuit) from an `Abc_Ntk_t` network.
 - It does not change the original `Abc_Ntk_t`. On the other hand, method `Abc_NtkToAig()` changes the representation of a node in `Abc_Ntk_t` to AIGs.
