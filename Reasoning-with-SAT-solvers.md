@@ -17,14 +17,16 @@
 - Method `sat_solver_new()` creates an empty SAT solver.
 
 5. How to manipulate an SAT solver (e.g., create variables, add clauses, solve with assumptions, etc)?  
-- In SAT solvers, variables and literals are just integers `int`. A positive literal of a variable is the double of it. A negative literal is a positive literal plus one. A clause or an assumption is an array of literals.
+- In SAT solvers, variables and literals are just integers `int`. A positive literal of a variable is the double of it. A negative literal is a positive literal plus one. Method `toLitCond()` converts a variable to a literal.
+- A clause or an assumption is an array of literals.
 - Method `sat_solver_addvar()` creates a new variable in the solver.
 - Method `sat_solver_setnvars()` creates a specified number of variables.
 - Method `sat_solver_addclause()` adds a clause into the solver. A clause, i.e., an integer array (`lit*`) is specified by the beginning and end of the array.
 - Method `sat_solver_add_buffer_enable()` adds clauses to assert the equivalence (namely, a buffer) between two variables controlled by an enabling variable.
+- Method `sat_solver_solver()` solves the formula. An assumption is given in a similar way as a clause.
 
 6. How to obtain the variable allocated for a specific gate in the AIG circuit?  
-- Field `pVarNums` stores a mapping from the ID of an `Aig_Obj_t` to its variable in `Cnf_Dat_t`.
+- Field `pVarNums` of `Cnf_Dat_t` stores a mapping from the ID of an `Aig_Obj_t` to its variable in `Cnf_Dat_t`.
 
 To answer the above questions, command `dsat` is a good starting point.
 - For questions about CNF formulas, refer to [this header file](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/sat/cnf/cnf.h).
