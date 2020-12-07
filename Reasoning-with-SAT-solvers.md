@@ -8,6 +8,7 @@
 - It has some optimizations to derive compact formulas. It does not literally convert each AIG node to clauses.
 
 3. How to manipulate a CNF formula (e.g., create a fresh copy of a CNF formula)?  
+- Clauses are stored in `pClauses` as a two-dimensional integer array.
 - Method `Cnf_DataDup()` duplicates a CNF formula.
 - Method `Cnf_DataLift()` increments variables in a formula by the specified number.
 - To create a fresh copy, first duplicate the original CNF formula and lift its variables.
