@@ -3,7 +3,10 @@
 - Method `Abc_NtkToDar()` derives an equivalent `Aig_Man_t` (global AIG circuit) from an `Abc_Ntk_t` network.
 - It does not change the original `Abc_Ntk_t`. On the other hand, method `Abc_NtkToAig()` changes the representation of a node in `Abc_Ntk_t` to AIGs.
 
-2. How to derive a CNF formula (`Cnf_Dat_t`) which describes an AIG circuit?
+2. How to derive a CNF formula (`Cnf_Dat_t`) which describes an AIG circuit?  
+- Method `Cnf_Derive()` encodes the behavior of an `Aig_Man_t` as a CNF formula `Cnf_Dat_t`.
+- It has some optimizations to derive compact formulas. It does not literally convert each AIG node to clauses.
+
 3. How to manipulate a CNF formula (e.g., rename variables)?
 4. How to initialize an SAT solver (`sat_solver`)?
 5. How to manipulate an SAT solver (e.g., create variables, add clauses, solve with assumptions, etc)?
