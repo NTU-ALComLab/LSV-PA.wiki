@@ -17,11 +17,11 @@
 - Method `sat_solver_new()` creates an empty SAT solver.
 
 5. How to manipulate an SAT solver (e.g., create variables, add clauses, solve with assumptions, etc)?  
-- In an SAT solver, variables and literals are just integers `int`. A positive literal of a variable is the double of it. A negative literal is a positive literal plus one. Method `toLitCond()` converts a variable to a literal.
+- In an SAT solver, variables and literals are just integers `int` (type `lit` is defined to be `int`). A positive literal of a variable is the double of it. A negative literal is a positive literal plus one. Method `toLitCond()` converts a variable to a literal.
 - A clause or an assumption is an array of literals.
 - Method `sat_solver_addvar()` creates a new variable in the solver.
 - Method `sat_solver_setnvars()` creates a specified number of variables.
-- Method `sat_solver_addclause()` adds a clause into the solver. A clause, i.e., an integer array (`lit*`) is specified by the beginning and end of the array.
+- Method `sat_solver_addclause()` adds a clause into the solver. A clause, i.e., an integer array (`lit*`), is specified by the beginning and end of the array.
 - Method `sat_solver_add_buffer_enable()` adds clauses to assert the equivalence (namely, a buffer) between two variables controlled by an enabling variable.
 - Method `sat_solver_solver()` solves the formula. An assumption is given in a similar way as a clause.
 
