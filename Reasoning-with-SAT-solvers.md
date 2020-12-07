@@ -23,6 +23,9 @@
 - Method `sat_solver_addclause()` adds a clause into the solver. A clause, i.e., an integer array (`lit*`) is specified by the beginning and end of the array.
 - Method `sat_solver_add_buffer_enable()` adds clauses to assert the equivalence (namely, a buffer) between two variables controlled by an enabling variable.
 
-6. How to obtain the variable allocated for a specific gate in the AIG circuit?
+6. How to obtain the variable allocated for a specific gate in the AIG circuit?  
+- Field `pVarNums` stores a mapping from the ID of an `Aig_Obj_t` to its variable in `Cnf_Dat_t`.
 
 To answer the above questions, command `dsat` is a good starting point.
+- For questions about CNF formulas, refer to [this header file](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/sat/cnf/cnf.h).
+- For questions about SAT solvers, refer to [this header file](https://github.com/NTU-ALComLab/LSV-PA/blob/master/src/sat/bsat/satSolver.h).
