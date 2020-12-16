@@ -14,3 +14,4 @@ It is not intended to be a comprehensive tutorial, but will cover most of the ne
 - [MIT online courses](https://missing.csail.mit.edu/2020/version-control/)
 - [Tutorial by Bitbucket](https://www.atlassian.com/git/tutorials)
 - [Pro Git](https://git-scm.com/book/en/v2)
+- [Git Internals](https://www.freecodecamp.org/news/git-internals-objects-branches-create-repo/) (for those who want to know what is under the hood)
