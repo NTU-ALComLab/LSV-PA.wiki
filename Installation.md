@@ -23,18 +23,5 @@ ABC9 commands:
  &dch             &decla           &deepsyn         &demiter
 ...
 ```
-
-If you want to know what a specific command does, you can type in the command and add a flag `-h`. ABC will give you a short description of the given command and list out all the available arguments. Here's an example of the help page of the command `strash`.
-```
-abc 01> strash -h
-usage: strash [-acrih]
-	        transforms combinational logic into an AIG
-	-a    : toggles between using all nodes and DFS nodes [default = DFS]
-	-c    : toggles cleanup to remove the dagling AIG nodes [default = all]
-	-r    : toggles using the record of AIG subgraphs [default = no]
-	-i    : toggles complementing the POs of the AIG [default = no]
-	-h    : print the command usage
-```
-
 You can type command `quit` to end the program.
 
