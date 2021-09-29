@@ -2,7 +2,7 @@ In the following we list the data structures that will probably be used in the P
 
 ## Important classes
 
-`Abc_Frame_t`: command registration, store the current network, etc
+`Abc_Frame_t`: command registration, store the current network, etc. 
 
 `Abc_Ntk_t`: model a network
 
