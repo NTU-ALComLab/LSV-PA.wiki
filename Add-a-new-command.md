@@ -12,6 +12,7 @@ The function `destroy` will be called before the external package is shut down.
 The best thing about this method is that you don't need to change other parts of ABC except your own package.
 It is more flexible and less error-prone for beginners.
 
+
 ### Implementing commands for the PAs
 
 There is no restriction about how you implement the commands for the PAs.
