@@ -1,4 +1,6 @@
-We refer to the [readme](https://github.com/berkeley-abc/abc/blob/master/README.md) of ABC for the installation instructions.
+We refer to the [readme](https://github.com/berkeley-abc/abc/blob/master/README.md) of ABC for the installation instructions. Further more, we strongly suggest everyone to use a Unix base(Linux, Macos) system.
+
+If you are a window user and don't have a linux server available, we suggest using [WSL](https://blog.miniasp.com/post/2019/02/01/Useful-tool-WSL-Windows-Subsystem-for-Linux).
 
 You might need to install some additional libraries such as `libreadline-dev`.
 
