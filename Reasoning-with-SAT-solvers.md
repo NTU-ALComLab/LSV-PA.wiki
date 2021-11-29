@@ -25,6 +25,7 @@
 - Method `sat_solver_addclause()` adds a clause into the solver. A clause, i.e., an integer array (`lit*`), is specified by the beginning and end of the array.
 - Method `sat_solver_add_buffer_enable()` adds clauses to assert the equivalence (namely, a buffer) between two variables controlled by an enabling variable.
 - Method `sat_solver_solve()` solves the formula. An assumption is given in a similar way as a clause.
+- Method `sat_solver_final()` returns a final conflict clause.
 
 6. How to obtain the variable allocated for a specific gate in the AIG circuit (`Aig_Man_t`)?  
 - Field `pVarNums` of `Cnf_Dat_t` stores a mapping from the ID of an `Aig_Obj_t` to its variable in `Cnf_Dat_t`.
