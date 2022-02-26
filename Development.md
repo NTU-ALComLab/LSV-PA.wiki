@@ -1,4 +1,4 @@
-In the [demo](../Demo), we have learned that ABC is composed of various commands.
+In the [demo](https://github.com/NTU-ALComLab/LSV-PA/wiki/Demo), we have learned that ABC is composed of various commands.
 You are required to add your own commands to finish the tasks in the PAs.
 
 We also need to understand basic data structures used in ABC, including `Abc_Frame_t`, `Abc_Ntk_t`, and `Abc_Obj_t`.
