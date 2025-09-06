@@ -11,7 +11,7 @@ It is not intended to be a comprehensive tutorial, but will cover most of the ne
 - [Resource](./Resource)
 
 ## Tips & FAQ
-- [PA1 (Fall 2025)](./)
+- [PA1 (2025)](./pa1_2025)
 
 ## Git Tutorial
 - [MIT online courses](https://missing.csail.mit.edu/2020/version-control/)
