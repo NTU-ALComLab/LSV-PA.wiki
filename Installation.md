@@ -2,7 +2,22 @@ We refer to the [readme](https://github.com/berkeley-abc/abc/blob/master/README.
 
 If you are a window user and don't have a linux server available, we suggest using [WSL](https://blog.miniasp.com/post/2019/02/01/Useful-tool-WSL-Windows-Subsystem-for-Linux).
 
+## Dependencies
+
 You might need to install some additional libraries such as `libreadline-dev`.
+
+For those who uses wsl in Windows, you may need to install the package `graphviz` and `gv` for the command `show` to work.
+For example, to install those packages in Ubuntu, please use the following command:
+```
+sudo apt-get install graphviz gv
+```
+Note that the command `show` can still fail after you install these packages if you have wsl1 instead of wsl2.
+The easiest way to fix it is to update your wsl1 to wsl2.
+To check your wsl version, open your windows powershell and run `wsl --version`.
+If there is an error, then your wsl is version 1. 
+In this case, please run `wsl --update` and then `wsl --install` to install your Ubuntu.
+
+## Running ABC
 
 After ABC is successfully installed, you can execute the binary and it will show you a command prompt like:
 ```
@@ -27,15 +42,6 @@ ABC9 commands:
 ```
 You can type command `quit` to end the program.
 
-For those who uses wsl in Windows, you may need to install the package `graphviz` and `gv` for the command `show` to work.
-For example, to install those packages in Ubuntu, please use the following command:
-```
-sudo apt-get install graphviz gv
-```
-Note that the command `show` can still fail after you install these packages if you have wsl1 instead of wsl2.
-The easiest way to fix it is to update your wsl1 to wsl2.
-To check your wsl version, open your windows powershell and run `wsl --version`.
-If there is an error, then your wsl is version 1. 
-In this case, please run `wsl --update` and then `wsl --install` to install your Ubuntu.
+
 
 
