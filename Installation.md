@@ -27,3 +27,15 @@ ABC9 commands:
 ```
 You can type command `quit` to end the program.
 
+For those who uses wsl in Windows, you may need to install the package `graphviz` and `gv` for the command `show` to work.
+For example, to install those packages in Ubuntu, please use the following command:
+```
+sudo apt-get install graphviz gv
+```
+Note that the command `show` can still fail after you install these packages if you have wsl1 instead of wsl2.
+The easiest way to fix it is to update your wsl1 to wsl2.
+To check your wsl version, open your windows powershell and run `wsl --version`.
+If there is an error, then your wsl is version 1. 
+In this case, please run `wsl --update` and then `wsl --install` to install your Ubuntu.
+
+
