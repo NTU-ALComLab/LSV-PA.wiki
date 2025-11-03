@@ -12,6 +12,7 @@ It is not intended to be a comprehensive tutorial, but will cover most of the ne
 
 ## Tips & FAQ
 - [PA1 (2025)](./PA1-2025)
+- [PA2 (2025)](./PA2-2025)
 
 ## Git Tutorial
 - [MIT online courses](https://missing.csail.mit.edu/2020/version-control/)
